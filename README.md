@@ -47,9 +47,3 @@ Images are resized and preprocessed using OpenCV before training.
 
 ---
 
-## ⚙️ How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/AI_Tomato_Ripeness_Detector.git
-   cd AI_Tomato_Ripeness_Detector
